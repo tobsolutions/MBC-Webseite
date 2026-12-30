@@ -24,6 +24,8 @@
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
+  --color-footer: var(--footer);
+  --color-footer-foreground: var(--footer-foreground);
   --color-brand: var(--brand);
   --color-brand-foreground: var(--brand-foreground);
   --color-destructive: var(--destructive);
@@ -55,6 +57,9 @@
   /* Werkstatt-/Ingenieur-Ästhetik: Stahlblau-Anthrazit + Blau-Akzent (#126094) */
   --brand: oklch(0.45 0.1 236);
   --brand-foreground: oklch(0.99 0.004 250);
+  /* Fußzeile bleibt in Hell- und Dunkelmodus dunkel (weißes Logo) */
+  --footer: oklch(0.28 0.04 255);
+  --footer-foreground: oklch(0.98 0.004 250);
   --background: oklch(0.98 0.004 250);
   --foreground: oklch(0.21 0.02 255);
   --card: oklch(1 0 0);
